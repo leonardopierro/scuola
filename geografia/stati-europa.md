@@ -7,7 +7,7 @@
 | Francia            | Parigi          | 🇫🇷       | Ovest Europa    | Europa Occidentale              | ⬅️          |
 | Belgio             | Bruxelles       | 🇧🇪       | Centro-Ovest    | Europa Occidentale              | ⬅️⬆️        |
 | Paesi Bassi        | Amsterdam       | 🇳🇱       | Nord-Ovest      | Europa Occidentale              | ⬅️⬆️        |
-| Regno Unito        | Londra          | 🇬🇧       | Nord-Ovest      | Europa Occidentale              | 🌊⬅️⬆️      |
+| Inghilterra        | Londra          | 🇬🇧       | Nord-Ovest      | Europa Occidentale              | 🌊⬅️⬆️      |
 | Irlanda            | Dublino         | 🇮🇪       | Nord-Ovest      | Europa Occidentale              | 🌊⬅️⬆️      |
 | **--- EUROPA CENTRALE ---** ||||| |
 | Germania           | Berlino         | 🇩🇪       | Centro Europa   | Europa Centrale                 | ⬆️          |
